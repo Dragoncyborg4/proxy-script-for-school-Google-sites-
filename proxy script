@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Run 3 Embed</title>
+  <style>
+    body, html { margin: 0; height: 100%; }
+    iframe { width: 100%; height: 100%; border: none; }
+  </style>
+</head>
+<body>
+  <iframe src="https://crazygames-unblocked.github.io/"></iframe>
+</body>
+</html>
